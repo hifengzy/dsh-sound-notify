@@ -59,7 +59,7 @@ const requiredFiles = [
   'lib/player.js',
   'cordis.patch.yml',
   'README.md',
-  'README.zh.md',
+  'README.en.md',
   'LICENSE',
   'sounds/success.aac',
   'sounds/fail.aac',
